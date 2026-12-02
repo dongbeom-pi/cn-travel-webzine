@@ -195,6 +195,80 @@
           "내용": "대형 크루즈는 흔들림이 적은 편이지만, 멀미가 걱정되면 멀미약을 챙기세요. 선내 공연이나 저녁 식사 때 입을 단정한 옷 한 벌도 있으면 좋아요."
         }
       }
+    },
+    {
+      "id": "cruise2-20261202-01",
+      "action": "saveIssue",
+      "args": {
+        "isNew": true,
+        "issue": {
+          "호수": 4,
+          "발행일": "2026-12-02",
+          "주차표기": "12월 1주차",
+          "커버제목": "크루즈 2탄, 이번엔 일본 북쪽 바다로",
+          "커버소개": "1탄에 이어 ADORA 메디테라니아호가 내년 5월 12일 다시 부산항에서 출발해요. 이번엔 하코다테를 비롯한 일본 곳곳을 도는 5박 6일 한일 크루즈예요. 12월 31일까지 완납하면 얼리버드 특가로 예약할 수 있어요.",
+          "커버사진": "https://images.pexels.com/photos/32609064/pexels-photo-32609064.jpeg?auto=compress&cs=tinysrgb&w=1600, https://images.pexels.com/photos/15241912/pexels-photo-15241912.jpeg?auto=compress&cs=tinysrgb&w=1600, https://images.pexels.com/photos/29863939/pexels-photo-29863939.jpeg?auto=compress&cs=tinysrgb&w=1600, https://images.pexels.com/photos/30264729/pexels-photo-30264729.jpeg?auto=compress&cs=tinysrgb&w=1600, https://images.pexels.com/photos/6044244/pexels-photo-6044244.jpeg?auto=compress&cs=tinysrgb&w=1600",
+          "커버링크": "",
+          "상품섹션제목": "부산에서 출발하는 한일 크루즈예요",
+          "팁섹션제목": "승선 전에 이것만 알아두세요"
+        }
+      }
+    },
+    {
+      "id": "cruise2-20261202-02",
+      "action": "approve",
+      "args": {
+        "id": "CN261201-DAAF",
+        "issue": 4
+      }
+    },
+    {
+      "id": "cruise2-20261202-03",
+      "action": "saveRow",
+      "args": {
+        "table": "팁",
+        "row": {
+          "호수": 4,
+          "제목": "승선 시간은 넉넉하게",
+          "내용": "크루즈는 출항 전에 승선 수속이 마감돼요. 안내받은 시간보다 여유 있게 부산항 국제여객터미널에 도착하세요."
+        }
+      }
+    },
+    {
+      "id": "cruise2-20261202-04",
+      "action": "saveRow",
+      "args": {
+        "table": "팁",
+        "row": {
+          "호수": 4,
+          "제목": "배 안에서는 객실 카드 하나로",
+          "내용": "크루즈에서는 보통 객실 카드로 선내 결제를 하고, 내리기 전에 한꺼번에 정산해요. 등록할 신용카드를 미리 준비해 두세요."
+        }
+      }
+    },
+    {
+      "id": "cruise2-20261202-05",
+      "action": "saveRow",
+      "args": {
+        "table": "팁",
+        "row": {
+          "호수": 4,
+          "제목": "기항지 투어는 미리 골라두세요",
+          "내용": "기항지 투어는 따로 신청하는 유료 프로그램이에요. 코스와 요금이 안내되면 가고 싶은 곳을 미리 골라두면 편해요."
+        }
+      }
+    },
+    {
+      "id": "cruise2-20261202-06",
+      "action": "saveRow",
+      "args": {
+        "table": "소식",
+        "row": {
+          "호수": 4,
+          "내용": "크루즈 1탄(5월 7일 출발, 후쿠오카·상해 5박 6일)도 12월 31일까지 얼리버드로 예약할 수 있어요.",
+          "링크": "https://cn-travel-magazine.vercel.app/products/P6F0DB88/"
+        }
+      }
     }
   ]
 }
